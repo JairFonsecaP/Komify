@@ -150,8 +150,8 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 Freelance software developer based in Colombia. Building KOMIFY as part of the *Análisis y Desarrollo de Software* program at SENA.
 
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [yourprofile](https://linkedin.com/in/yourprofile)
+- GitHub: [@JairFonsecaP](https://github.com/JairFonsecaP)
+- LinkedIn: [hectorfonsecap](https://linkedin.com/in/hectorfonsecap)
 
 ---
 
